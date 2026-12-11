@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="34 contributions in the last 30 days, best day 13">
+<title>34 contributions in the last 30 days, best day 13</title>
+<style>
+text { font-family: 'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
+.t { fill: #f0f0f0; } .d { fill: #8a8a8a; } .r { fill: #e5484d; } .b { font-weight: 700; }
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+.line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.8s ease-in-out .2s backwards; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="839" height="249" rx="10" fill="#000000" stroke="#222222"/>
+<path d="M10.5 0.5 H829.5 A10 10 0 0 1 839.5 10.5 V32 H0.5 V10.5 A10 10 0 0 1 10.5 0.5 Z" fill="#0d0d0d"/>
+<line x1="0.5" y1="32" x2="839.5" y2="32" stroke="#222222"/>
+<circle cx="18" cy="16.5" r="5" fill="#8b0000"/><circle cx="34" cy="16.5" r="5" fill="#333"/><circle cx="50" cy="16.5" r="5" fill="#333"/>
+<text x="420.0" y="21" text-anchor="middle" font-size="12" class="d">~/activity --last 30d</text>
+<line x1="52" y1="206.0" x2="816" y2="206.0" stroke="#1a1a1a"/>
+<text x="42" y="210.0" font-size="11" text-anchor="end" class="d">0</text>
+<line x1="52" y1="168.5" x2="816" y2="168.5" stroke="#1a1a1a"/>
+<text x="42" y="172.5" font-size="11" text-anchor="end" class="d">4</text>
+<line x1="52" y1="131.0" x2="816" y2="131.0" stroke="#1a1a1a"/>
+<text x="42" y="135.0" font-size="11" text-anchor="end" class="d">8</text>
+<line x1="52" y1="93.5" x2="816" y2="93.5" stroke="#1a1a1a"/>
+<text x="42" y="97.5" font-size="11" text-anchor="end" class="d">12</text>
+<line x1="52" y1="56.0" x2="816" y2="56.0" stroke="#1a1a1a"/>
+<text x="42" y="60.0" font-size="11" text-anchor="end" class="d">16</text>
+<text x="157.4" y="228" font-size="11" text-anchor="middle" class="d">11-16</text>
+<text x="289.1" y="228" font-size="11" text-anchor="middle" class="d">11-21</text>
+<text x="420.8" y="228" font-size="11" text-anchor="middle" class="d">11-26</text>
+<text x="552.6" y="228" font-size="11" text-anchor="middle" class="d">12-01</text>
+<text x="684.3" y="228" font-size="11" text-anchor="middle" class="d">12-06</text>
+<text x="816.0" y="228" font-size="11" text-anchor="middle" class="d">12-11</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b0000" stop-opacity=".55"/><stop offset="1" stop-color="#8b0000" stop-opacity="0"/></linearGradient></defs>
+<path d="M52.0,206.0 L78.3,187.2 L104.7,206.0 L131.0,206.0 L157.4,206.0 L183.7,196.6 L210.1,206.0 L236.4,206.0 L262.8,206.0 L289.1,206.0 L315.4,206.0 L341.8,206.0 L368.1,196.6 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,206.0 L526.2,206.0 L552.6,206.0 L578.9,206.0 L605.2,187.2 L631.6,206.0 L657.9,168.5 L684.3,206.0 L710.6,206.0 L737.0,131.0 L763.3,177.9 L789.7,84.1 L816.0,206.0 L816,206 L52,206 Z" fill="url(#g)" style="animation: fade 1s ease-out .6s backwards"/>
+<path class="line" d="M52.0,206.0 L78.3,187.2 L104.7,206.0 L131.0,206.0 L157.4,206.0 L183.7,196.6 L210.1,206.0 L236.4,206.0 L262.8,206.0 L289.1,206.0 L315.4,206.0 L341.8,206.0 L368.1,196.6 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,206.0 L526.2,206.0 L552.6,206.0 L578.9,206.0 L605.2,187.2 L631.6,206.0 L657.9,168.5 L684.3,206.0 L710.6,206.0 L737.0,131.0 L763.3,177.9 L789.7,84.1 L816.0,206.0" pathLength="1" fill="none" stroke="#e5484d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.3" cy="187.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.35s backwards"><title>2026-11-13: 2</title></circle>
+<circle cx="183.7" cy="196.6" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.53s backwards"><title>2026-11-17: 1</title></circle>
+<circle cx="368.1" cy="196.6" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.86s backwards"><title>2026-11-24: 1</title></circle>
+<circle cx="605.2" cy="187.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.28s backwards"><title>2026-12-03: 2</title></circle>
+<circle cx="657.9" cy="168.5" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.37s backwards"><title>2026-12-05: 4</title></circle>
+<circle cx="737.0" cy="131.0" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.51s backwards"><title>2026-12-08: 8</title></circle>
+<circle cx="763.3" cy="177.9" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.56s backwards"><title>2026-12-09: 3</title></circle>
+<circle cx="789.7" cy="84.1" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.61s backwards"><title>2026-12-10: 13</title></circle>
+<text x="52" y="46" font-size="12"><tspan class="r">›</tspan> <tspan class="t">34 contributions</tspan><tspan class="d"> in the last 30 days · best day 13 · 8 active days</tspan></text>
+</svg>

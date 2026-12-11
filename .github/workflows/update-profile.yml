@@ -1,0 +1,55 @@
+name: update profile
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/**
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      # ubuntu-latest ships Python 3 and the script uses only the standard library.
+      - name: Generate cards and README sections
+        env:
+          # Optional: a PROFILE_TOKEN secret (your own personal access token) is used
+          # instead when present. The default token sees what your public profile shows.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_profile.py
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light&color_snake=#8b0000&color_dots=#ebedf0,#f5c6c6,#e5484d,#b00000,#6b0000
+            assets/snake-dark.svg?palette=github-dark&color_snake=#e5484d&color_dots=#161616,#3b0000,#5c0000,#8b0000,#c00000
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "chore: refresh profile"
+          git pull --rebase
+          git push
