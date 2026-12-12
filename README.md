@@ -56,6 +56,7 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 <h2>▌RECENT ACTIVITY</h2>
 
 <!-- activity:start -->
+- `2026-12-11` ↑ pushed to [guilhermeladislau](https://github.com/guilhermeladislau/guilhermeladislau)
 - `2026-12-11` ★ starred [affaan-m/ECC](https://github.com/affaan-m/ECC)
 - `2026-12-10` ★ starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
 - `2026-12-10` ★ starred [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
@@ -63,7 +64,6 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 - `2026-12-08` ↑ pushed to [VexaBoard](https://github.com/guilhermeladislau/VexaBoard)
 - `2026-11-24` ↑ pushed to [Vinicius-Christ/CircuitosLogicos-Proj](https://github.com/Vinicius-Christ/CircuitosLogicos-Proj)
 - `2026-11-17` ↑ pushed to [Vinicius-Christ/CircuitosLogicos-Proj](https://github.com/Vinicius-Christ/CircuitosLogicos-Proj)
-- `2026-11-10` ↑ pushed to [Vinicius-Christ/CircuitosLogicos-Proj](https://github.com/Vinicius-Christ/CircuitosLogicos-Proj)
 <!-- activity:end -->
 
 <h2>▌LATEST PROJECTS</h2>
@@ -71,8 +71,8 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 <!-- projects:start -->
 | project | about | stack | ★ | last push |
 | --- | --- | --- | :-: | --- |
+| [**nutrihub**](https://github.com/guilhermeladislau/nutrihub) | — | `Dart` | 0 | `2026-12-11` |
 | [**VexaBoard**](https://github.com/guilhermeladislau/VexaBoard) | — | `TypeScript` | 0 | `2026-12-09` |
-| [**nutrihub**](https://github.com/guilhermeladislau/nutrihub) | — | `Dart` | 0 | `2026-12-05` |
 | [**InfraMonitor-Panel**](https://github.com/guilhermeladislau/InfraMonitor-Panel) | — | `TypeScript` | 1 | `2026-11-06` |
 | [**apostas**](https://github.com/guilhermeladislau/apostas) | — | `JavaScript` | 0 | `2026-10-29` |
 <!-- projects:end -->
@@ -116,5 +116,5 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 </p>
 
 <p align="center">
-    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-11<!-- sync:end --></sub>
+    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-12<!-- sync:end --></sub>
 </p>
