@@ -24,24 +24,24 @@ text { font-family: 'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'DejaV
 <text x="42" y="97.5" font-size="11" text-anchor="end" class="d">30</text>
 <line x1="52" y1="56.0" x2="816" y2="56.0" stroke="#1a1a1a"/>
 <text x="42" y="60.0" font-size="11" text-anchor="end" class="d">40</text>
-<text x="157.4" y="228" font-size="11" text-anchor="middle" class="d">11-19</text>
-<text x="289.1" y="228" font-size="11" text-anchor="middle" class="d">11-24</text>
-<text x="420.8" y="228" font-size="11" text-anchor="middle" class="d">11-29</text>
-<text x="552.6" y="228" font-size="11" text-anchor="middle" class="d">12-04</text>
-<text x="684.3" y="228" font-size="11" text-anchor="middle" class="d">12-09</text>
-<text x="816.0" y="228" font-size="11" text-anchor="middle" class="d">12-14</text>
+<text x="157.4" y="228" font-size="11" text-anchor="middle" class="d">11-20</text>
+<text x="289.1" y="228" font-size="11" text-anchor="middle" class="d">11-25</text>
+<text x="420.8" y="228" font-size="11" text-anchor="middle" class="d">11-30</text>
+<text x="552.6" y="228" font-size="11" text-anchor="middle" class="d">12-05</text>
+<text x="684.3" y="228" font-size="11" text-anchor="middle" class="d">12-10</text>
+<text x="816.0" y="228" font-size="11" text-anchor="middle" class="d">12-15</text>
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b0000" stop-opacity=".55"/><stop offset="1" stop-color="#8b0000" stop-opacity="0"/></linearGradient></defs>
-<path d="M52.0,206.0 L78.3,206.0 L104.7,202.2 L131.0,206.0 L157.4,206.0 L183.7,206.0 L210.1,206.0 L236.4,206.0 L262.8,206.0 L289.1,202.2 L315.4,206.0 L341.8,206.0 L368.1,206.0 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,206.0 L526.2,198.5 L552.6,206.0 L578.9,191.0 L605.2,206.0 L631.6,206.0 L657.9,179.8 L684.3,191.0 L710.6,157.2 L737.0,112.2 L763.3,187.2 L789.7,172.2 L816.0,206.0 L816,206 L52,206 Z" fill="url(#g)" style="animation: fade 1s ease-out .6s backwards"/>
-<path class="line" d="M52.0,206.0 L78.3,206.0 L104.7,202.2 L131.0,206.0 L157.4,206.0 L183.7,206.0 L210.1,206.0 L236.4,206.0 L262.8,206.0 L289.1,202.2 L315.4,206.0 L341.8,206.0 L368.1,206.0 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,206.0 L526.2,198.5 L552.6,206.0 L578.9,191.0 L605.2,206.0 L631.6,206.0 L657.9,179.8 L684.3,191.0 L710.6,157.2 L737.0,112.2 L763.3,187.2 L789.7,172.2 L816.0,206.0" pathLength="1" fill="none" stroke="#e5484d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="104.7" cy="202.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.39s backwards"><title>2026-11-17: 1</title></circle>
-<circle cx="289.1" cy="202.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.72s backwards"><title>2026-11-24: 1</title></circle>
-<circle cx="526.2" cy="198.5" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.14s backwards"><title>2026-12-03: 2</title></circle>
-<circle cx="578.9" cy="191.0" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.23s backwards"><title>2026-12-05: 4</title></circle>
-<circle cx="657.9" cy="179.8" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.37s backwards"><title>2026-12-08: 7</title></circle>
-<circle cx="684.3" cy="191.0" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.42s backwards"><title>2026-12-09: 4</title></circle>
-<circle cx="710.6" cy="157.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.47s backwards"><title>2026-12-10: 13</title></circle>
-<circle cx="737.0" cy="112.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.51s backwards"><title>2026-12-11: 25</title></circle>
-<circle cx="763.3" cy="187.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.56s backwards"><title>2026-12-12: 5</title></circle>
-<circle cx="789.7" cy="172.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.61s backwards"><title>2026-12-13: 9</title></circle>
+<path d="M52.0,206.0 L78.3,202.2 L104.7,206.0 L131.0,206.0 L157.4,206.0 L183.7,206.0 L210.1,206.0 L236.4,206.0 L262.8,202.2 L289.1,206.0 L315.4,206.0 L341.8,206.0 L368.1,206.0 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,198.5 L526.2,206.0 L552.6,191.0 L578.9,206.0 L605.2,206.0 L631.6,179.8 L657.9,191.0 L684.3,157.2 L710.6,112.2 L737.0,187.2 L763.3,172.2 L789.7,206.0 L816.0,206.0 L816,206 L52,206 Z" fill="url(#g)" style="animation: fade 1s ease-out .6s backwards"/>
+<path class="line" d="M52.0,206.0 L78.3,202.2 L104.7,206.0 L131.0,206.0 L157.4,206.0 L183.7,206.0 L210.1,206.0 L236.4,206.0 L262.8,202.2 L289.1,206.0 L315.4,206.0 L341.8,206.0 L368.1,206.0 L394.5,206.0 L420.8,206.0 L447.2,206.0 L473.5,206.0 L499.9,198.5 L526.2,206.0 L552.6,191.0 L578.9,206.0 L605.2,206.0 L631.6,179.8 L657.9,191.0 L684.3,157.2 L710.6,112.2 L737.0,187.2 L763.3,172.2 L789.7,206.0 L816.0,206.0" pathLength="1" fill="none" stroke="#e5484d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.3" cy="202.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.35s backwards"><title>2026-11-17: 1</title></circle>
+<circle cx="262.8" cy="202.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 0.67s backwards"><title>2026-11-24: 1</title></circle>
+<circle cx="499.9" cy="198.5" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.09s backwards"><title>2026-12-03: 2</title></circle>
+<circle cx="552.6" cy="191.0" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.19s backwards"><title>2026-12-05: 4</title></circle>
+<circle cx="631.6" cy="179.8" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.33s backwards"><title>2026-12-08: 7</title></circle>
+<circle cx="657.9" cy="191.0" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.37s backwards"><title>2026-12-09: 4</title></circle>
+<circle cx="684.3" cy="157.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.42s backwards"><title>2026-12-10: 13</title></circle>
+<circle cx="710.6" cy="112.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.47s backwards"><title>2026-12-11: 25</title></circle>
+<circle cx="737.0" cy="187.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.51s backwards"><title>2026-12-12: 5</title></circle>
+<circle cx="763.3" cy="172.2" r="3" fill="#000000" stroke="#e5484d" stroke-width="1.5" style="animation: fade .3s ease-out 1.56s backwards"><title>2026-12-13: 9</title></circle>
 <text x="52" y="46" font-size="12"><tspan class="r">›</tspan> <tspan class="t">71 contributions</tspan><tspan class="d"> in the last 30 days · best day 25 · 10 active days</tspan></text>
 </svg>
