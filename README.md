@@ -71,8 +71,8 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 <!-- projects:start -->
 | project | about | stack | ★ | last push |
 | --- | --- | --- | :-: | --- |
+| [**VexaBoard**](https://github.com/guilhermeladislau/VexaBoard) | — | `TypeScript` | 0 | `2026-12-20` |
 | [**nutrihub**](https://github.com/guilhermeladislau/nutrihub) | — | `Dart` | 0 | `2026-12-11` |
-| [**VexaBoard**](https://github.com/guilhermeladislau/VexaBoard) | — | `TypeScript` | 0 | `2026-12-09` |
 | [**InfraMonitor-Panel**](https://github.com/guilhermeladislau/InfraMonitor-Panel) | — | `TypeScript` | 1 | `2026-11-06` |
 | [**apostas**](https://github.com/guilhermeladislau/apostas) | — | `JavaScript` | 0 | `2026-10-29` |
 <!-- projects:end -->
@@ -116,5 +116,5 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 </p>
 
 <p align="center">
-    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-20<!-- sync:end --></sub>
+    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-21<!-- sync:end --></sub>
 </p>
