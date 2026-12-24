@@ -116,5 +116,5 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 </p>
 
 <p align="center">
-    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-23<!-- sync:end --></sub>
+    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2026-12-24<!-- sync:end --></sub>
 </p>
