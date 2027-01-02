@@ -71,10 +71,10 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 <!-- projects:start -->
 | project | about | stack | ★ | last push |
 | --- | --- | --- | :-: | --- |
+| [**S.I.D.N.E.I**](https://github.com/guilhermeladislau/S.I.D.N.E.I) | Sistema Inteligente Digital de Núcleo Executor Independente | `—` | 0 | `2027-01-01` |
 | [**VexaBoard**](https://github.com/guilhermeladislau/VexaBoard) | — | `TypeScript` | 0 | `2026-12-22` |
 | [**nutrihub**](https://github.com/guilhermeladislau/nutrihub) | — | `Dart` | 0 | `2026-12-11` |
 | [**InfraMonitor-Panel**](https://github.com/guilhermeladislau/InfraMonitor-Panel) | — | `TypeScript` | 1 | `2026-11-06` |
-| [**apostas**](https://github.com/guilhermeladislau/apostas) | — | `JavaScript` | 0 | `2026-10-29` |
 <!-- projects:end -->
 
 <hr>
@@ -116,5 +116,5 @@ This profile is a collection of experiments, research notes, tools, proofs of co
 </p>
 
 <p align="center">
-    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2027-01-01<!-- sync:end --></sub>
+    <sub>auto-updated every 6 hours by GitHub Actions · last sync <!-- sync:start -->2027-01-02<!-- sync:end --></sub>
 </p>
